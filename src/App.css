@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  margin-top: 60px;
+  font-family: Poppins, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body {
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #3f0071);
+  color: white;
+  height:100vh;
+}
+
+.gpa-container {
+  width: 500px;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.06);
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+}
+h3{
+  text-align: center;
+}
+input,
+select,option {
+  height: 38px;
+  margin-bottom: 12px;
+  padding-left: 15px;
+  font-size: 16px;
+  color: white;
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  outline: none;
+  border-radius: 25px;
+}
+select option {
+  color: black;
+  background: white;
+}
+
+input::placeholder {
+  color: #cccccc;
+}
+
+input {
+  width: 280px;
+  margin-right:10px;
+}
+
+select {
+  width: 80px;
+}
+
+.btn,
+.dbtn {
+  height: 38px;
+  padding: 0 20px;
+  margin: 8px;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn {
+  background: #ff7b00;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: #ff9500;
+}
+
+.dbtn {
+  background: #ff0000;
+}
+
+.dbtn:hover {
+  transform: scale(1.05);
+  background: #ff000060;
+}
